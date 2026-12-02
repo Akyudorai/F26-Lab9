@@ -116,9 +116,7 @@ Now it is your turn.
 
 ### lab9a - Overload the subtraction operator `-` [2.0 points]
 
-- Create a new Python file called `complexnumber.py`.
-- Copy the above class code in the file.
-- Create a new method called `__sub__()`. This method should take two objects of the class and subtract them. This is the same as the implementation of `__add__()`. Just subtract instead of addition.
+- In ComplexNumber, create a new method called `__sub__()`. This method should take two objects of the class and subtract them. This is the same as the implementation of `__add__()`. Just subtract instead of addition.
 - Create a new file called `complexnumber_tester.py`.
 - Import your class, write the main function and write code to test the functionality of `__sub__()`.
 - Run the script from command line using the command: Python ./complexnumbers_tester.py.
@@ -145,7 +143,7 @@ Over the past three weeks, we have covered several key concepts in Python, inclu
   
 ## Lab 9 Sign-Off
 - Submit the pdf including the above mentioned screenshots.
-- The screenshot must show your username on github codespaces.
+- The screenshot must show your username on github.
 - Make sure screenshots are readable.
 - Name your file as: StudentFullName_PRG101_Lab9.pdf
 
