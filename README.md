@@ -2,7 +2,7 @@
 ### Submission Details
 
 In this lab, you will work on two examples to overload math operators and use "Python’s special functions".
-Write the scripts in "GitHub Codespaces". 
+
 For this lab, consider taking screenshots and creating a pdf. For some of the tasks, you will need to capture more than one screenshots to show all the code.
 
 ### Lab Objectives
@@ -13,7 +13,9 @@ For this lab, consider taking screenshots and creating a pdf. For some of the ta
 
 ## INVESTIGATION 1: PYTHON OPERATOR OVERLOADING
 Operator overloading allows you to define how operators behave with objects of your custom classes. This is done by defining special methods in your class. Let’s explore some of these methods in detail.
+
 Let's create a class that represents ComplexNumbers in maths, we will overload the +, -, __str__, and __repr__ methods.
+
 Complex numbers are numbers that have both a real part and an imaginary part. They are usually written in the form ( a + bi ), where ( a ) is the real part and ( b ) is the imaginary part, and ( i ) is the imaginary unit with the property that ( i^2 = -1 ).
 
 **Example of a Complex Number**
